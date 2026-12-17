@@ -1,0 +1,15 @@
+{
+  "repository": {
+    "owner": "rgokhale1209",
+    "name": "AIQE_Capstone_2026"
+  },
+  "user": {
+    "username": "rgokhale1209"
+  },
+  "search": {
+    "invalidRepositoryName": "AIQE_Capstone_2026_No_Such_Repository_999999"
+  },
+  "api": {
+    "missingRepositoryName": "AIQE_Capstone_2026_Missing_999999"
+  }
+}

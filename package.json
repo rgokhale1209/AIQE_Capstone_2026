@@ -3,7 +3,15 @@
   "version": "1.0.0",
   "description": "",
   "scripts": {
-    "ai:usage": "node scripts/log-ai-usage.js"
+    "ai:usage": "node scripts/log-ai-usage.js",
+    "config:check": "npx playwright test --list",
+    "type:check": "tsc --noEmit",
+    "test:ui": "playwright test tests/ui --project=chromium",
+    "test:api": "playwright test tests/api --project=chromium",
+    "test:e2e": "playwright test tests/e2e --project=chromium",
+    "test:smoke": "playwright test --grep @smoke --project=chromium",
+    "test:all": "playwright test --project=chromium",
+    "report": "playwright show-report"
   },
   "keywords": [],
   "author": "",
@@ -11,6 +19,8 @@
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.66.0",
-    "@types/node": "^26.6.12"
+    "@types/node": "^26.6.12",
+    "dotenv": "^18.0.10",
+    "typescript": "^7.0.2"
   }
 }
